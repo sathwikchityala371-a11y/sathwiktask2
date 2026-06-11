@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sathwik Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#1d2033;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#161827;
+}
+
+.logo{
+    color:#ffb400;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+    text-align:center;
+    flex-direction:column;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:4px solid #ffb400;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero h2{
+    color:#ffb400;
+    margin:10px 0;
+}
+
+.hero p{
+    width:60%;
+    margin:auto;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ffb400;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px;
+    text-align:center;
+}
+
+h2{
+    color:#ffb400;
+    margin-bottom:20px;
+}
+
+.skills span{
+    display:inline-block;
+    background:#2c3048;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.project{
+    background:#2c3048;
+    padding:20px;
+    margin:15px auto;
+    width:300px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#161827;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">Sathwik</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <img src="https://via.placeholder.com/180" alt="Profile">
+    <h1>Sathwik</h1>
+    <h2>Web Developer</h2>
+    <p>
+        I am an Engineering Student passionate about Web Development.
+        I create responsive websites using HTML, CSS and JavaScript.
+    </p>
+    <a href="#" class="btn">Download Resume</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I'm Sathwik. I enjoy building modern and user-friendly websites.
+        My interests include Web Development, Programming and Database Management.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>MySQL</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Designed a personal portfolio using HTML and CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>Student Database System</h3>
+        <p>Developed a database project using PHP and MySQL.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: sathwik@gmail.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 Sathwik Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
